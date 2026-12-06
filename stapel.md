@@ -10,6 +10,8 @@ description: building the right thing right
 
 👍👍 oder wenigstens 👍:
 
+<!-- December 2026 -->
+- [Programming Clojure](https://pragprog.com/titles/shcloj4/programming-clojure-fourth-edition/)
 <!-- November 2026 -->
 - [The Product Management Playbook](https://rosenfeldmedia.com/books/product-management-playbook/)
 - [Android Programming for Beginners](https://www.packtpub.com/en-ch/product/android-programming-for-beginners-9781806698424)
